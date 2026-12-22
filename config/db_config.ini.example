@@ -1,0 +1,13 @@
+; 数据库连接配置样例
+; 使用方法：把本文件复制为 config/db_config.ini（与 db_config.ini.example 同目录），
+; 然后按本机实际环境填写。真实 db_config.ini 不提交到仓库（含密码）。
+; 程序查找顺序：可执行文件目录/config/db_config.ini，其次当前工作目录/config/db_config.ini
+
+[database]
+host=127.0.0.1
+port=3306
+name=campus_nav
+user=campus_app
+password=请填写真实密码
+; 连接选项可选，例如指定字符集：
+options=MYSQL_OPT_RECONNECT=1

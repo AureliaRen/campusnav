@@ -1,0 +1,17 @@
+# 本地真实配置（含密码），提交/打包时排除
+config/db_config.ini
+
+# 构建产物
+build/
+cmake-build-*/
+out/
+
+# 系统杂项
+Thumbs.db
+.DS_Store
+
+# 打包产物（提交包目录与 zip）
+dist/
+
+# 第三方参考图（仅本地参考，不入库）
+docs/素材/ref/
